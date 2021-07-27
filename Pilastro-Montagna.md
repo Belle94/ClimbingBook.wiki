@@ -44,10 +44,10 @@ Pitch:
 13. Si prosegue in conserva, seguendo la crestina (I/II) fino ad un punto più pianeggiante dove è possibile togliersi l'imbrago. continuare a piedi fino alla cima su terreno facile con roccie appoggiate.
 
 
-### Discesa
+### Descent
 Scendere la cresta, lato mare, che scende fino alla base. Si può notare il ghiaione superato all'attacco e il rifugio. Si segue il sentiero verso NordOvest fino a un bivio. si vede chiaramente il rifugio a 15 minuti. Imboccare a destra il bivio seguendo le indicazioni del sentiero (n.7). Seguirlo fino a raggiungere la strada. (1h 30min)
 
-### Attacco
+### ACCESS
 Dal punto di pacheggio tornare 500m indietro, sulla strada asfaltata, dopo alcune curve a lato della strada, è ben visibile uno spiazzo con alcuni tavolini in legno da cui parte il sentiero segnato (n. 7), imboccarlo.
 
 Oltre un tornante ad un bivio tenersi a destra e seguire una serie di ometti (e una freccia rossa) che salgono per una traccia evidente. Salire ripidamente! Seguendo la traccia fino a un buco, la traccia si perde un po’. Salire ancora senza via obbligata fino a raggiungere la base della parete NE, fuori da gli alberi attraversare da destra a sinistra il ghiaione alla base della parete. a lato sinistro del ghiaione salire percorrendo una traccia che continua nel bosco fino alla cresta (2 ometti). Giunti in cresta si può notare il pilastro montagna.
