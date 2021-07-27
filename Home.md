@@ -1,6 +1,6 @@
 Le Mie Vie
 ===
-17. [[Pilastro Montagna]] , Pania Secca.
+17. [[Pilastro Montagna]], Pania Secca.
 16. la via emme..le, torre Emmele.
 15. Tranquillo e Placido, monte Baffelan
 14. Cacciavillani, Pitra di Bismantova
