@@ -12,6 +12,8 @@ Pilastro Montagna - Pania Secca
 | **difficulty**		| V+	            	   | **Rock**		        |      	marmo          	|
 | **water**		        | nope             	   | **Date**			| sat. 24/07/2021       |
 
+### Location
+Mountain Pania Secca, Alpi Apuane, Italy
 
 ### Description
 Pitch: 
@@ -43,11 +45,7 @@ Pitch:
 
 
 ### Discesa
-
 Scendere la cresta, lato mare, che scende fino alla base. Si può notare il ghiaione superato all'attacco e il rifugio. Si segue il sentiero verso NordOvest fino a un bivio. si vede chiaramente il rifugio a 15 minuti. Imboccare a destra il bivio seguendo le indicazioni del sentiero (n.7). Seguirlo fino a raggiungere la strada. (1h 30min)
-
-### Location
-Mountain Pania Secca, Alpi Apuane, Italy
 
 ### Attacco
 Dal punto di pacheggio tornare 500m indietro, sulla strada asfaltata, dopo alcune curve a lato della strada, è ben visibile uno spiazzo con alcuni tavolini in legno da cui parte il sentiero segnato (n. 7), imboccarlo.
