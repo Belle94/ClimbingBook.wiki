@@ -1,22 +1,23 @@
 Pilastro Montagna - Pania Secca
 ===
 
-### Overall table
+### Tabella riassuntiva
 
 |  	                        | 	  	           |   				| 	  		| 
 |-------------------------------|--------------------------|----------------------------|-----------------------|
-| **First Ascent** 		|	 Euro Montagna	   |                            |                       |
-|**Climb. meters**		|	400m	           | **Elevation** 		| 1717m peak	        |       
-|**Climb. time**		|	~ 6h               |  **Face**			| SE             	|
-| **overall difficulty**        | TD3	                   | **Numb. pitches**          |	13	      	|
-| **difficulty**		| V+	            	   | **Rock**		        |      	marmo          	|
-| **water**		        | nope             	   | **Date**			| sat. 24/07/2021       |
+|**Prima ascensione** 		|	 Euro Montagna	   |                            |                       |
+|**Metri Climb**		|	400m	           | **Altitudine** 		| 1717m punta	        |       
+|**Tempo Climb**		|	~ 6h               | **Esposizione**			| SE             	|
+|**Tempo Attacco**		|	~ 1.30h             | **Tempo Discesa**			| ~ 1.30h          	|
+|**Diff. Globale**        | TD3	               | **Num. Soste**          |	13	      	|
+|**Difficoltà**		| V+	            	   | **Roccia**		        |      	marmo          	|
+|**Acqua**		        | nope             	   | **Data**			| sab. 24/07/2021       |
 
-### Location
+### Posizione
 Mountain Pania Secca, Alpi Apuane, Italy
 
-### Description
-Pitch: 
+### Descrizione
+Tiri: 
 1. salire verticalmente il diedro con qualche ciuffo d’erba, alcuni passi di (V+), fino ad uscire su terreno appoggiato, sostare su due chiodi uniti da cordini brutti. I due chiodi sono in linea verticale, ho rinforzato con cordino su uno spuncione di roccia a destra della sosta. (40 m – 6 chiodi).
 
 2. salire dritto l'evidente diedro sopra la sosta seguendo i chiodi. un passo impegnativo a metà (V+). Si continua fino a sosta su due chiodi e cordone. (30 m – 5 chiodi).
@@ -44,7 +45,7 @@ Pitch:
 13. Si prosegue in conserva, seguendo la crestina (I/II) fino ad un punto più pianeggiante dove è possibile togliersi l'imbrago. continuare a piedi fino alla cima su terreno facile con roccie appoggiate.
 
 
-### Descent
+### Discesa
 Scendere la cresta, lato mare, che scende fino alla base. Si può notare il ghiaione superato all'attacco e il rifugio. Si segue il sentiero verso NordOvest fino a un bivio. si vede chiaramente il rifugio a 15 minuti. Imboccare a destra il bivio seguendo le indicazioni del sentiero (n.7). Seguirlo fino a raggiungere la strada. (1h 30min)
 
 ### Access
@@ -56,7 +57,7 @@ Scendendo si incontra il canale del Trimpello, attraversarlo e così si arriva a
 
 Noi qui abbiamo iniziato a salire la cresta aiutandoci con alcuni alberi cercando i punti più deboli. dopo un primo tratto ripido si giunge alla base della via caratterizzata da una sosta a spit. Qui inizia verticalmente la via.
 
-### Parking
+### Parcheggio
 Noi abbiamo parcheggiato [qui](https://goo.gl/maps/afBNvxk9zoARwM9F6) a bordo della strada sterrata (3€).
 
 ### Equipment
