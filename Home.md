@@ -19,7 +19,7 @@ Le Mie Ripetute
 16. la via Emme..le, torre Emmele.
 17. [[Pilastro Montagna]], Pania Secca.
 18. [[Detassis vidi]], Corna Rossa, Brenta.
-19. Diedro manolo, Pian della Paia - Dain, Valle del Sarca.
+19. [[Diedro Manolo]], Pian della Paia - Dain, Valle del Sarca.
 20. Selene, Parete di San Paolo, Valle del Sarca.
 21. Elios, Parete di San Paolo, Valle del Sarca.
 22. Essusiai, Coste dell'Anglone, Valle del Sarca.
