@@ -21,10 +21,10 @@ Pian della Paia-Dain, Valle del Sarca, Prealpi Trentine.
 ### Descrizione
 Tiri:
 
-1. Pianta a sx, pianta a dx e salire il diedro sopra, quindi pianta continuare a salire il diedro, altra pianta. Sosta su chiodi. 4m, IV, V, 1 friend incastrato, 1 cordone, 3 chiodi.
+1. Salire il diedro, quindi passare l'evidente pianta continuare a salire il diedro, altra pianta. Sosta su chiodi. 40m, IV, V, 1 friend incastrato, 1 cordone, 3 chiodi.
 
 2. Tiro chiave, prima del tetto andare prima leggermente a sx seguendo i chiodi, poi sotto al tetto a destra, scavalare con possibili cordoni da tirare (li avete tirati?). 
-Continuare a salire seguendo i chiodi per pochi metri fino a sosta. Sosta su 3 chiodi con un piccolissimo terrazzino dopo lo strapiombo. VI+ di manolo. bellissimo.
+Continuare a salire seguendo i chiodi per pochi metri fino a sosta. Sosta su 3 chiodi con un piccolissimo terrazzino dopo lo strapiombo. 25m VI+ di manolo. bellissimo.
 
 3. Salire, Quindi ignorare la prima sosta brutta con tre chiodi e proseguire dritto lungo il diedro fino a una sosta sue 3 chiodi con cordone. 35m V+
 Qui forse noi abbiamo sbagliato e abbiamo sostato alla prima sosta brutta intermedia, percìo abbiamo saltato la sosta sucessiva (più bella) fino alla sosta del quarto tiro. tiro bellissimo. 55m, V+. 
