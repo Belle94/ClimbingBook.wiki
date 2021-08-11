@@ -53,6 +53,8 @@ Continuare a salire per percorso semplice protegendosi su arbusti, attrezzare un
 
 3. Salire fin sotto la parete dove inizia la via. II.
 
+il diedro inizia ai piedi del bosco in corrispondenza di una pianta (sx).
+
 ### Discesa
 Su terreno facile entrare nel bosco e camminare verso destra, quindi salire. 
 Salendo si incontrano prima piccole tracce, poi un sentiero più marcato fino a sfociare su uno spiazzo. 
