@@ -25,3 +25,4 @@ Le Mie Ripetute
 22. Essusiai, Coste dell'Anglone, Valle del Sarca.
 23. Kasnapoff, Seconda torre del sella, Sella.
 24. Schubert, piz ciavazes, Sella.
+25. UnKnown, Sassorosso, Garfagnana, 0 protezioni, completamente trad.
