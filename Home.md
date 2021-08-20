@@ -26,3 +26,4 @@ Le Mie Ripetute
 23. Kasnapoff, Seconda torre del sella, Sella.
 24. Schubert, piz ciavazes, Sella.
 25. UnKnown, Sassorosso, Garfagnana, 0 protezioni, completamente trad.
+26. Zuffa-Lenzi, Pietra di Bismantova
