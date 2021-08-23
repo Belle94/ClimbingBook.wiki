@@ -29,3 +29,4 @@ Le Mie Ripetute
 26. Zuffa-Lenzi, Pietra di Bismantova
 27. Ultimo Volo dell’Aquila
 Pania di Corfino, Sassorosso
+28. Oppio-Colnaghi, pizzo d'uccello, apuane.
